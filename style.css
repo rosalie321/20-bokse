@@ -1,0 +1,297 @@
+/* ******************INDSTILLINGER For opgave 1-20*************** */
+/* ***************Det er herunder du skal rette:***************** */
+
+/*-------------------------------boks 1--------------------------------*/
+.box1 .content {
+  /*Her styles teksten*/
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.6rem;
+  text-shadow: 2px 2px 5px magenta;
+  color: white;
+}
+
+/*-------------------------------boks 2--------------------------------*/
+.box2 .content {
+  /*Her styles teksten*/
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 300;
+}
+
+/*-------------------------------boks 3--------------------------------*/
+.box3 .content {
+  /*Her styles teksten*/
+  color: green;
+  font-size: 1.4rem;
+  text-indent: 30px;
+  text-shadow: 1px 1px 3px limegreen;
+  font-weight: lighter;
+}
+/* OBS: first-letter skal styles på p-elementet, ikke selve .content */
+.box3 .content p::first-letter {
+  color: blue;
+  font-size: 3rem;
+  text-shadow: 2px 2px 1px lime;
+}
+
+/*-------------------------------boks 4--------------------------------*/
+.box4 .content {
+  /*Her styles teksten*/
+  text-transform: uppercase;
+  font-size: 1.3rem;
+  color: red;
+}
+
+/*-------------------------------boks 5--------------------------------*/
+@font-face {
+  font-family: "minfont";
+  /* Brug begge linjer hvis du har BEGGE filer */
+  src: url("elriolobo/elriott2-webfont.woff2") format("woff2"),
+    url("elriolobo/elriott2-webfont.woff") format("woff");
+  /* Hvis du KUN har .woff, så slet linjen med .woff2 ovenfor og behold .woff-linjen */
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.box5 .content {
+  font-family: "minfont", sans-serif; /* VIGTIGT: navnet skal matche @font-face nøjagtigt */
+  font-size: 64px;
+  font-weight: normal;
+  color: #f59c00;
+}
+
+/*-------------------------------boks 6--------------------------------*/
+/* Korrigeret sti/filnavne til Russiano webfont-kittet */
+@font-face {
+  font-family: "russianoregular";
+  src: url("russiano/russiano-webfont.woff2") format("woff2"),
+    url("russiano/russiano-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.box6 .content {
+  font-family: "russianoregular", sans-serif;
+  font-size: 49px;
+  color: rgb(196, 12, 12);
+  font-weight: normal;
+}
+
+/*-------------------------------boks 7--------------------------------*/
+.box7 .content {
+  /*Her bruger du fonten (husk at linke til google-fonten i head i din html)*/
+  font-family: "Krona One", sans-serif;
+  font-size: 42px;
+  color: #2b6cb0; /* blå som i eksemplet */
+}
+
+/*-------------------------------boks 8--------------------------------*/
+.box8 .content {
+  /*Her bruger du google-fonten (som du linker til i din html)*/
+  font-family: "Pacifico", cursive;
+  font-size: 60px;
+  color: rgb(177, 79, 246);
+}
+
+/*-------------------------------boks 9--------------------------------*/
+.box9 .content {
+  /*Her styles teksten*/
+  background-color: rgba(183, 255, 0, 0.387); /* lys grøn */
+  font-size: 19px;
+  line-height: 1; /* gør linjeafstanden større */
+  padding: 10px;
+}
+
+/*-------------------------------boks 10--------------------------------*/
+.box10 .content {
+  /*Her styles teksten*/
+  font-size: 18px;
+  letter-spacing: 2px;
+  background-color: rgba(160, 243, 243, 0.241);
+  padding: 10px;
+}
+
+/*-------------------------------boks 11--------------------------------*/
+.box11 .content a {
+  /*Her styles dit link*/
+  color: orangered;
+  text-decoration: none;
+  font-weight: bold;
+}
+.box11 .content a:hover {
+  text-decoration: underline;
+}
+
+/*-------------------------------boks 12--------------------------------*/
+.box12 .content {
+  /*Her indsættes baggrundsbillede vha. background-image og background-size */
+  background-image: url("bg_images/himmel.jpeg");
+  background-size: cover;
+  background-position: center;
+
+  /*Her styles teksten*/
+  font-size: 35px;
+  font-weight: bold;
+  color: rgb(154, 47, 47);
+  padding: 20px;
+  text-align: left;
+}
+
+/*-------------------------------boks 13--------------------------------*/
+.box13 .content {
+  /*Her styles teksten (størrelse og "weight")*/
+  font-size: 4rem;
+  font-weight: bolder;
+
+  /*Her indsættes baggrundsbillede vha. background-image og background-size */
+  background-image: url("bg_images/himmel.jpeg");
+  background-size: cover;
+  background-position: center;
+
+  /*Her indsættes baggrundsbilledet som fyld i teksten og teksten gøres transparent*/
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  text-align: left;
+  padding-left: 10px;
+}
+
+/*-------------------------------boks 14--------------------------------*/
+.box14 .content {
+  /*Her indsættes gradient vha. background-image*/
+  background-image: linear-gradient(
+    180deg,
+    #ff00c8,
+    #e466ba,
+    #ddca6c,
+    #e26b1c,
+    #ff1e1e
+  );
+
+  /*Her styles teksten*/
+  font-size: 29px;
+  font-style: italic;
+  color: white;
+  text-align: right;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+/*-------------------------------boks 15--------------------------------*/
+.box15 .content {
+  /*Her indsættes de to baggrunde vha. background separeret af komma - husk at den der skal ligge øverst skal stå først*/
+  background: url("bg_images/blomst.png") no-repeat right 12px center,
+    linear-gradient(180deg, #eb9a2f, #d25bd0);
+
+  /* størrelse på de to baggrunde separeret af komma */
+  background-size: 25%, 100%, cover;
+
+  /*Her styles teksten*/
+  color: white;
+  font-size: 22px;
+  text-align: left;
+  padding: 30px;
+
+  background-position: right bottom;
+}
+
+/*-------------------------------boks 16--------------------------------*/
+.box16 .content {
+  /*Her indsættes gradient vha. background-image*/
+  background-image: repeating-radial-gradient(
+    circle at top left,
+    black,
+    maroon 20px,
+    pink 40px,
+    white 60px
+  );
+  height: 150px;
+  border: 1px solid #333;
+  border-radius: 6px;
+}
+
+/*-------------------------------boks 17--------------------------------*/
+.box17 .content {
+  /*Kode som flexer indholdet*/
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  /*Kode som sætter baggrundsbillede (himmel.jpg ind)*/
+  background-image: url("bg_images/himmel.jpeg");
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+}
+
+.box17 .content .kvadrat1,
+.box17 .content .kvadrat2 {
+  width: 100px;
+  height: 100px;
+  border: 1px dashed magenta;
+  background-image: url("bg_images/blomst.png");
+  background-size: cover;
+}
+
+/* Fuld gul baggrund */
+.box17 .content .kvadrat1 {
+  background-color: rgb(255, 217, 0);
+}
+
+/* Gennemsigtig gul baggrund */
+.box17 .content .kvadrat2 {
+  background-color: rgba(255, 255, 0, 0.5);
+}
+
+/*-------------------------------boks 18--------------------------------*/
+.box18 .content {
+  /*Kode som flexer indholdet*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /*Indsæt blåt baggrundsbillede*/
+  background-image: url(bg_images/blue.jpeg);
+  padding: 20px;
+}
+
+.box18 .content .kvadrat {
+  /*Styling af boksen: width & height*/
+  width: 100px;
+  height: 100px;
+
+  /*Indsæt blomsten med background-image og background-size*/
+  background-image: url("bg_images/blomst.png");
+  background-size: cover;
+
+  /*Brug filter så blomsten får en sepia toning*/
+  filter: sepia(80%);
+  border: 1px solid #333;
+}
+
+/*-------------------------------boks 19--------------------------------*/
+.box19 .content {
+  background-color: #ff00d0;
+  padding: 35px;
+  border-radius: 10px;
+}
+.box19 .content p {
+  font-size: 1rem;
+  color: #eeff00;
+  text-transform: uppercase;
+  text-shadow: 1px 7px 3px rgba(12, 217, 236, 0.699);
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+/*-------------------------------boks 20--------------------------------*/
+.box20 .content {
+  background: linear-gradient(135deg, #ffad09, #99f2c8);
+  color: white;
+  font-size: 2rem;
+  font-style: italic;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+}
